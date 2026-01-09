@@ -58,7 +58,7 @@ export default function Principles() {
             </div>
           </div>
           <p className="text-lg text-neutral-600 max-w-2xl">
-            These aren't buzzwords—they're constraints that shape how I work.
+            These aren&apos;t buzzwords—they&apos;re constraints that shape how I work.
           </p>
         </motion.div>
 

@@ -26,10 +26,10 @@ export default function Contact() {
 
           <div className="space-y-8">
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-light leading-tight">
-              If you're working on a problem
+              If you&apos;re working on a problem
             </h2>
             <p className="text-xl text-neutral-600 leading-relaxed">
-              that requires data, systems thinking, or quantitative research, I'd like to hear about it.
+              that requires data, systems thinking, or quantitative research, I&apos;d like to hear about it.
             </p>
           </div>
           
